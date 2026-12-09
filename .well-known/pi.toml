@@ -1,1 +1,6 @@
-
+[[CURRENCIES]]
+code="Thai"
+issuer="GAJVDPB4FIVXZO6DPCGFDM5YXEEKTRR3FCFAI5YXXK5JHXJD7NMTBFDS"
+name="Thailand"
+desc="สมาคมเครือข่าย Pi เพื่อพัฒนาชุมชนเศรษฐกิจไทย"
+image="https://raw.githubusercontent.com/data2518/PFX/refs/heads/main/.well-known/134570.jpg"
